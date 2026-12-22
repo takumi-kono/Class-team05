@@ -671,3 +671,321 @@ p {
         text-align: center
     }
 }
+
+
+
+===============================================
+
+/* Recreation Page Start Here */
+
+
+/* HERO */
+
+.recreation-hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(110deg,
+            rgba(5, 24, 59, .97),
+            rgba(7, 50, 105, .85),
+            rgba(35, 49, 127, .75)),
+        url("https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1800") center/cover;
+
+    color: white;
+    padding: 90px 20px;
+}
+
+.recreation-hero-content {
+    max-width: 800px;
+    width: 100%;
+}
+
+.recreation-label {
+    display: inline-block;
+
+    color: var(--cyan);
+    border: 1px solid var(--cyan);
+
+    border-radius: 30px;
+
+    padding: 7px 18px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+.recreation-hero h1 {
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+}
+
+.recreation-hero h1 .gradient {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.recreation-hero p {
+    color: #d6e8ff;
+    font-size: 16px;
+}
+
+.recreation-line {
+    width: 65px;
+    height: 3px;
+
+    background: var(--gradient);
+
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+.recreation-english {
+    color: var(--cyan);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+
+/* MAIN SECTION */
+
+.recreation-section {
+    background: #ffffff;
+}
+
+.recreation-intro {
+    max-width: 720px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.recreation-number {
+    display: inline-block;
+
+    color: var(--blue);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+.recreation-intro h2 {
+    color: var(--navy);
+
+    font-size: 28px;
+    font-weight: 800;
+
+    margin-bottom: 22px;
+}
+
+.recreation-intro p {
+    color: #718096;
+
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* MEMORY CARDS */
+
+.memory {
+    background: #ffffff;
+
+    padding: 35px 40px;
+    margin-bottom: 30px;
+
+    border: 1px solid #e4edfa;
+    border-top: 4px solid var(--blue);
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px #12335b0d;
+
+    transition: .3s;
+}
+
+.memory:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 30px #12335b18;
+}
+
+.memory h2 {
+    color: var(--navy);
+
+    font-size: 25px;
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.memory h3 {
+    color: var(--blue);
+
+    font-size: 15px;
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+.memory p {
+    color: #718096;
+
+    font-size: 15px;
+    line-height: 2;
+
+    margin-bottom: 17px;
+}
+
+
+/* READ MORE */
+
+.memory details {
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #e1eaf5;
+}
+
+.memory summary {
+    cursor: pointer;
+
+    list-style: none;
+
+    color: var(--blue);
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.memory summary:hover {
+    color: var(--purple);
+}
+
+.memory summary::-webkit-details-marker {
+    display: none;
+}
+
+.memory summary::after {
+    content: "+";
+
+    float: right;
+
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.memory details[open] summary::after {
+    content: "−";
+}
+
+.memory details p {
+    margin-top: 18px;
+
+    padding: 18px;
+
+    background: var(--light);
+
+    border-radius: 10px;
+
+    color: #718096;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .recreation-hero {
+        min-height: 400px;
+        padding: 70px 20px;
+    }
+
+    .recreation-hero h1 {
+        font-size: 30px;
+    }
+
+    .recreation-hero p {
+        font-size: 14px;
+    }
+
+    .recreation-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .recreation-english {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .recreation-intro {
+        margin-bottom: 40px;
+    }
+
+    .recreation-intro h2 {
+        font-size: 24px;
+    }
+
+    .recreation-intro p {
+        font-size: 14px;
+    }
+
+    .memory {
+        padding: 28px 22px;
+        margin-bottom: 22px;
+    }
+
+    .memory h2 {
+        font-size: 21px;
+    }
+
+    .memory h3 {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .memory p {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .recreation-hero h1 {
+        font-size: 26px;
+    }
+
+    .recreation-intro h2 {
+        font-size: 21px;
+    }
+
+    .memory {
+        padding: 25px 18px;
+    }
+
+}
+
+
+/* /* Recreation Page End Here */
+
+===============================================
