@@ -1,19 +1,269 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-　<link rel="stylesheet" href="css/style.css">
-  <title>私たちの学校紹介</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODE SAMURAI | Group Project</title>
+    <link rel="icon" href="assets/code-samurai-logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="CSS/style.css">
+
 </head>
+
 <body>
-  <h1>私たちの学校へようこそ！</h1>
-  <p>私たちの学校の魅力を紹介します。</p>
 
-  <h2>学校紹介</h2>
-  <p>ここに学校の紹介を書きます。</p>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <img src="Images/logo.png" alt="Code Samurai">
+                <div>CODE SAMURAI<small>LEARN · CREATE · GROW</small></div>
+            </a>
 
-  <h2>私たちのグループ</h2>
-  <p>ここにメンバーの紹介を書きます。</p>
+            <button class="menu" id="menu" aria-label="メニュー">☰</button>
+
+            <nav class="nav" id="nav">
+                <a href="#school">学校の案内</a>
+                <a href="#classes">いちばん楽しい授業</a>
+                <a href="#parttime">学生のアルバイト事情</a>
+                <a href="#recreation">レクリエーションの思い出</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-label">WELCOME TO CODE SAMURAI</span>
+            <h1>私たちの学校生活を<br><span class="gradient">一緒に楽しもう。</span></h1>
+            <p>学校の魅力や楽しい授業、学生生活の思い出を紹介します。私たちの毎日を通して学校の素晴らしさを感じてください。</p>
+            <div class="buttons">
+                <a href="#school" class="btn primary">学校について知る →</a>
+                <a href="#classes" class="btn outline">コンテンツを見る</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="main">ホーム　/　<span>学校紹介</span></div>
+    </div>
+
+    <!-- SCHOOL INTRO -->
+    <section class="section" id="school">
+        <div class="main intro-grid">
+            <div class="intro-img">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=900" alt="学校">
+            </div>
+            <div class="intro-text">
+                <span>ABOUT OUR SCHOOL</span>
+                <h2>私たちの学校へ<br><span class="gradient">ようこそ！</span></h2>
+                <p>私たちの学校には、毎日たくさんの発見と学びがあります。仲間と一緒に勉強したり、新しいことに挑戦したり、かけがえのない思い出を作っています。</p>
+                <p>このWebサイトでは学校の魅力や授業、学生生活について詳しく紹介します。</p>
+                <a href="#classes" class="btn primary">もっと詳しく見る →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features">
+        <div class="main">
+            <div class="heading">
+                <span>OUR FEATURES</span>
+                <h2>学校生活の魅力</h2>
+                <p>私たちの学校には楽しいことがたくさんあります。</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✦</div>
+                    <h3>楽しい授業</h3>
+                    <p>先生や友達と一緒に新しい知識や技術を楽しく学びます。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⌘</div>
+                    <h3>学生生活</h3>
+                    <p>勉強だけでなくアルバイトや友達との時間も大切にしています。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">★</div>
+                    <h3>楽しい思い出</h3>
+                    <p>イベントやレクリエーションを通して素敵な思い出を作ります。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENT & SIDEBAR -->
+    <section class="section" id="classes">
+        <div class="main">
+            <div class="content-heading">
+                <span>EXPLORE OUR SCHOOL</span>
+                <h2>学校紹介コンテンツ</h2>
+                <p>学校のさまざまな魅力を4つのテーマで紹介します。</p>
+            </div>
+
+            <div class="content-layout">
+                <div class="cards">
+
+                    <article class="card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800" alt="学校の案内">
+                        </div>
+                        <div class="card-body">
+                            <span>SCHOOL LIFE</span>
+                            <h3>学校の案内</h3>
+                            <p>私たちが通っている学校の特徴や設備、学校生活について紹介します。</p>
+                            <a href="#school" class="card-link">詳しく見る →</a>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800" alt="授業">
+                        </div>
+                        <div class="card-body">
+                            <span>OUR CLASSES</span>
+                            <h3>いちばん楽しい授業</h3>
+                            <p>私たちが特に楽しいと感じた授業や印象に残っている体験を紹介します。</p>
+                            <a href="#classes" class="card-link">詳しく見る →</a>
+                        </div>
+                    </article>
+
+                    <article class="card" id="parttime">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=800" alt="アルバイト">
+                        </div>
+                        <div class="card-body">
+                            <span>PART-TIME JOB</span>
+                            <h3>学生のアルバイト事情</h3>
+                            <p>学生たちのアルバイトや日々の仕事について紹介します。</p>
+                            <a href="#parttime" class="card-link">詳しく見る →</a>
+                        </div>
+                    </article>
+
+                    <article class="card" id="recreation">
+                        <div class="card-img">
+                            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800"
+                                alt="レクリエーション">
+                        </div>
+                        <div class="card-body">
+                            <span>MEMORIES</span>
+                            <h3>レクリエーションの思い出</h3>
+                            <p>友達と一緒に楽しんだイベントや忘れられない学校行事を紹介します。</p>
+                            <a href="#recreation" class="card-link">詳しく見る →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- SIDEBAR -->
+                <aside>
+                    <div class="sidebar-box">
+                        <h3>メニュー</h3>
+                        <ul>
+                            <li><a href="#school">学校の案内 →</a></li>
+                            <li><a href="#classes">いちばん楽しい授業 →</a></li>
+                            <li><a href="#parttime">学生のアルバイト事情 →</a></li>
+                            <li><a href="#recreation">レクリエーションの思い出 →</a></li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-cta">
+                        <h3>CODE SAMURAI</h3>
+                        <p>私たちの学校生活をもっと知ってください！</p>
+                        <a href="#contact" class="btn primary">お問い合わせ →</a>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+        <div class="main">
+            <h2>私たちの学校生活を<br>もっと知ってみませんか？</h2>
+            <p>楽しい授業、友達との思い出、学校の魅力をご覧ください。</p>
+            <a href="#school" class="btn primary">学校紹介を見る →</a>
+        </div>
+    </section>
+
+    <!-- SUB FOOTER -->
+    <section class="sub-footer">
+        <div class="main sub-inner">
+            <div>
+                <h3>CODE SAMURAI</h3>
+                <p>私たちの学校生活と素敵な思い出。</p>
+            </div>
+            <div class="social">
+                <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="main">
+            <div class="footer-grid">
+                <div>
+                    <a href="#home" class="logo">
+                        <img src="Images/logo.png" alt="Logo">
+                        <div>CODE SAMURAI<small>LEARN · CREATE · GROW</small></div>
+                    </a>
+                    <p>私たちの学校の魅力や楽しい授業、学生生活の思い出を紹介するWebサイトです。</p>
+                </div>
+                <div>
+                    <h3>サイトメニュー</h3>
+                    <ul>
+                        <li><a href="#home">ホーム</a></li>
+                        <li><a href="#school">学校の案内</a></li>
+                        <li><a href="#classes">いちばん楽しい授業</a></li>
+                        <li><a href="#parttime">学生のアルバイト事情</a></li>
+                        <li><a href="#recreation">レクリエーションの思い出</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>CODE SAMURAI</h3>
+                    <ul>
+                        <li><a href="#school">学校について</a></li>
+                        <li><a href="#classes">コンテンツ紹介</a></li>
+                        <li><a href="#contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 CODE SAMURAI. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menu = document.getElementById("menu");
+        const nav = document.getElementById("nav");
+
+        menu.addEventListener("click", () => {
+            nav.classList.toggle("active");
+            const open = nav.classList.contains("active");
+            menu.textContent = open ? "✕" : "☰";
+            menu.setAttribute("aria-expanded", open);
+        });
+
+        document.querySelectorAll(".nav a").forEach(link => {
+            link.addEventListener("click", () => {
+                nav.classList.remove("active");
+                menu.textContent = "☰";
+                menu.setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+
 </body>
+
 </html>
